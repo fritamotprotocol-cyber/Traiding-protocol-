@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#232a3b"/>
+    </linearGradient>
+    <linearGradient id="wolfG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="0.5" stop-color="#f43f5e"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <!-- Фирменный тёмный тайл со скруглением -->
+  <rect x="4" y="4" width="504" height="504" rx="96" fill="url(#bgG)"/>
+  <!-- Геометрический волк: уши, голова, морда -->
+  <polygon points="156,168 196,56 248,146" fill="url(#wolfG)"/>
+  <polygon points="264,146 316,56 356,168" fill="url(#wolfG)"/>
+  <polygon points="156,168 356,168 362,320 256,398 150,320" fill="url(#wolfG)"/>
+  <polygon points="166,168 196,74 238,148" fill="#7c3aed"/>
+  <polygon points="274,148 316,74 346,168" fill="#7c3aed"/>
+  <polygon points="156,168 356,168 344,206 168,206" fill="#000000" fill-opacity="0.25"/>
+  <polygon points="192,234 212,228 219,248 198,254" fill="#ffb84d"/>
+  <polygon points="293,228 313,234 314,254 294,248" fill="#ffb84d"/>
+  <polygon points="212,292 300,292 276,362 236,362" fill="#6d28d9"/>
+  <polygon points="256,384 238,352 274,352" fill="#0b0e14"/>
+  <polygon points="150,320 134,354 172,346" fill="url(#wolfG)"/>
+  <polygon points="362,320 378,354 340,346" fill="url(#wolfG)"/>
+</svg>

@@ -1,0 +1,2072 @@
+[
+ {
+  "id": 135,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 136,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 137,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 138,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 139,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 140,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 141,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 142,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 143,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 144,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 145,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 146,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 147,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 148,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 149,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 150,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 151,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 152,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 153,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 154,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 155,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 156,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 157,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 158,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 159,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 160,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 161,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 162,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 163,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 164,
+  "date": "2026-08-01",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 165,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 166,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 167,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 168,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 169,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 170,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 171,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 172,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 173,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 174,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 175,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 176,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 177,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 178,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 179,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 180,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 181,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 182,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 183,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 184,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 185,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 186,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 187,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 188,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 189,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 190,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 191,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 192,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 193,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 194,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 195,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 196,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 197,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 198,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 199,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 200,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 201,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 202,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 203,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 204,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 205,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 206,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 207,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 208,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 209,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 210,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 211,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 212,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 213,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 214,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 215,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 216,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 217,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 218,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 219,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 220,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 221,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 222,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 223,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 224,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 225,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 226,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 227,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 228,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 229,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 230,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 231,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 232,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 233,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 234,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 235,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 236,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 237,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 238,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 239,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 240,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 241,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 242,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 243,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 244,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 245,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 246,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 247,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 248,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 249,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 250,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 251,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 252,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 253,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 254,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 255,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 256,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 257,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 258,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 259,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 260,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 261,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 262,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 263,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 264,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 265,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 266,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 267,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 268,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 269,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 270,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 271,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 272,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 273,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 274,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 275,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 276,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 277,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 278,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 279,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 280,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 281,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 282,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 283,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 284,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 285,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 286,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 287,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 288,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 289,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 290,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 291,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 292,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 293,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 294,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 295,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 296,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 297,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 298,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 299,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 300,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 301,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 302,
+  "date": "2026-08-02",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 303,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 304,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 305,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 306,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 307,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 308,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 309,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 310,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 311,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 312,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 313,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 314,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 315,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 316,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 317,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 318,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 319,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 320,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 321,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 322,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 323,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 324,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 325,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 326,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 327,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 328,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 329,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 330,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 331,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 332,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 333,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 334,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 335,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 336,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 337,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 338,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ },
+ {
+  "id": 339,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:flat"
+ },
+ {
+  "id": 340,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 99.95,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:kill-switch"
+ },
+ {
+  "id": 341,
+  "date": "2026-08-03",
+  "symbol": "BTCUSDT",
+  "entry": 100.0,
+  "exit": 95.952,
+  "signal": null,
+  "latency": null,
+  "note": "live_bot:paper:stop"
+ }
+]

@@ -1,0 +1,9 @@
+[Unit]
+Description=Проверка heartbeat live_bot.py (разовый запуск, вызывается таймером)
+
+[Service]
+Type=oneshot
+User=YOUR_USERNAME
+WorkingDirectory=/path/to/backtest_app
+EnvironmentFile=/path/to/backtest_app/.env
+ExecStart=/usr/bin/python3 heartbeat_check.py --max-age 20 --quiet

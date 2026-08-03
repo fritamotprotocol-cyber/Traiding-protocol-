@@ -1,0 +1,14 @@
+============================================================
+Сервер запущен. Открой в браузере: http://127.0.0.1:5050
+Чтобы остановить — нажми Ctrl+C в этом окне терминала.
+============================================================
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5050
+Press CTRL+C to quit
+127.0.0.1 - - [31/Jul/2026 21:29:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [31/Jul/2026 21:29:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [31/Jul/2026 21:29:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [31/Jul/2026 21:29:11] "GET /static/chart.umd.min.js HTTP/1.1" 304 -
+127.0.0.1 - - [31/Jul/2026 21:29:11] "GET /api/backtest?symbol=DOGEUSDT&interval=1d&limit=500&balance=100&fee=0.1&slip=0.05&strategy=donchian&start=&end=&channel=20&atrfilt=20&atrfm=1.0&risk=2&stopmode=pct&stop=3&atrperiod=14&atrmult=3&tp=0&trail=0 HTTP/1.1" 200 -

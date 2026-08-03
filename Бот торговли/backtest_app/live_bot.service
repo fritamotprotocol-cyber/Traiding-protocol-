@@ -1,0 +1,21 @@
+[Unit]
+Description=live_bot.py - торговый бот Reversal (Binance)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# ЗАМЕНИТЕ на реальные пути и пользователя перед использованием
+User=YOUR_USERNAME
+WorkingDirectory=/path/to/backtest_app
+# Ключи и вебхук лучше передавать через EnvironmentFile, а не хардкодить тут
+EnvironmentFile=/path/to/backtest_app/.env
+ExecStart=/usr/bin/python3 live_bot.py --mode testnet --watch 15
+Restart=on-failure
+RestartSec=30
+# Не уходить в бесконечный цикл рестартов при постоянно падающей конфигурации
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Install]
+WantedBy=multi-user.target

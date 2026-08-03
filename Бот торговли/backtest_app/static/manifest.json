@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Skoll Trading — терминал алготрейдинга",
+  "short_name": "Skoll",
+  "description": "Терминал алготрейдинга: бэктесты, walk-forward, Monte Carlo, портфель, бумажная торговля и торговый агент.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "lang": "ru",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/static/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "/static/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

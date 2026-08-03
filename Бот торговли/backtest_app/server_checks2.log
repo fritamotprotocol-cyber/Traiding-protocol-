@@ -1,0 +1,14 @@
+============================================================
+Сервер запущен. Открой в браузере: http://127.0.0.1:5099
+Авторизация: пароль задан (DASH_PASSWORD или сохранённый)
+Чтобы остановить — нажми Ctrl+C в этом окне терминала.
+============================================================
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5099
+Press CTRL+C to quit
+127.0.0.1 - - [03/Aug/2026 23:02:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Aug/2026 23:04:02] "GET /api/checks HTTP/1.1" 401 -
+127.0.0.1 - - [03/Aug/2026 23:04:02] "POST /api/login HTTP/1.1" 401 -
+127.0.0.1 - - [03/Aug/2026 23:04:02] "GET /api/checks HTTP/1.1" 401 -
